@@ -1,0 +1,2056 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/Los_Angeles",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 13,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 13,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 16,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 1,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 6,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "0a494513-be36-4920-b167-61276dc57943",
+        "name": "Salads & snacks",
+        "items": [
+          {
+            "id": "2cf70921-ba60-4dfa-aa20-e0c46dab17d9",
+            "name": "Larb gai",
+            "image": "photos/larb-gai.png",
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "6a43088f-c2a9-46d9-b8f7-b4895f96a937"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.028Z",
+            "categoryId": "0a494513-be36-4920-b167-61276dc57943",
+            "description": "Minced chicken with lime, mint, shallots and toasted rice powder.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "1d34fa32-d41e-4fab-94e1-61d81cb37d4c",
+            "name": "Som tam",
+            "image": "photos/som-tam.png",
+            "price": 1300,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "f4247e41-d33d-4f21-ac6f-f34a86cfe001",
+              "6a43088f-c2a9-46d9-b8f7-b4895f96a937"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.053Z",
+            "categoryId": "0a494513-be36-4920-b167-61276dc57943",
+            "description": "Green papaya pounded with lime, palm sugar, fish sauce, tomato and long beans.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0a334d59-70ef-411c-98dc-cfac45a5431b",
+            "name": "Tod mun pla",
+            "image": "photos/tod-mun-pla.png",
+            "price": 1250,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.064Z",
+            "categoryId": "0a494513-be36-4920-b167-61276dc57943",
+            "description": "Six red curry fish cakes with long bean and makrut lime leaf. Cucumber relish.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b8082918-92fb-4cf8-9ebb-927974e2b503",
+            "name": "Moo ping",
+            "image": "photos/moo-ping.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "55ac1a40-e3a5-4f5e-8055-3dec9c9fe60d",
+              "6a43088f-c2a9-46d9-b8f7-b4895f96a937"
+            ],
+            "variants": [
+              {
+                "id": "8b6569a3-90f5-4ccb-9713-91851dbeb6c8",
+                "name": "Three skewers",
+                "price": 950,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "24b34078-0f55-450b-b5c2-0890534d3894",
+                "name": "Five skewers",
+                "price": 1450,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.075Z",
+            "categoryId": "0a494513-be36-4920-b167-61276dc57943",
+            "description": "Pork skewers glazed with coconut milk over charcoal.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "efe2187e-d337-4897-bc0d-6f6444d23589",
+            "name": "Crispy spring rolls",
+            "image": "photos/spring-rolls.png",
+            "price": 975,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.089Z",
+            "categoryId": "0a494513-be36-4920-b167-61276dc57943",
+            "description": "Glass noodles, cabbage and carrot, fried hard. Sweet plum sauce.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:56.985Z",
+        "description": "Pounded, dressed or fried when you order. Lime first, everything else after."
+      },
+      {
+        "id": "31597886-1720-4191-ad2a-637e9e71b949",
+        "name": "Noodles",
+        "items": [
+          {
+            "id": "33d3e109-747d-4e0d-8312-0b4cbe4b72c5",
+            "name": "Pad see ew",
+            "image": "photos/pad-see-ew.png",
+            "price": 1625,
+            "visible": true,
+            "groupIds": [
+              "a03441ab-b57d-4cce-8d3b-d6f748143ac4",
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "af5c8d56-9414-44ab-87e9-b6efebed7058"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.098Z",
+            "categoryId": "31597886-1720-4191-ad2a-637e9e71b949",
+            "description": "Wide rice noodles charred in dark soy with Chinese broccoli and egg.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4c1fb6d9-d446-41be-841b-80651548568a",
+            "name": "Pad Thai",
+            "image": "photos/pad-thai.png",
+            "price": 1650,
+            "visible": true,
+            "groupIds": [
+              "97f25f04-652e-4784-855c-2020ebe5968b",
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "af5c8d56-9414-44ab-87e9-b6efebed7058"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.109Z",
+            "categoryId": "31597886-1720-4191-ad2a-637e9e71b949",
+            "description": "Thin noodles, tamarind, tofu, egg and garlic chives. Peanuts and chili on the side.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4e3ac6b7-6825-423e-9902-d442a659f0e0",
+            "name": "Pad kee mao",
+            "image": "photos/pad-kee-mao.png",
+            "price": 1625,
+            "visible": true,
+            "groupIds": [
+              "a03441ab-b57d-4cce-8d3b-d6f748143ac4",
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "af5c8d56-9414-44ab-87e9-b6efebed7058"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.116Z",
+            "categoryId": "31597886-1720-4191-ad2a-637e9e71b949",
+            "description": "Drunken noodles: holy basil, long chilies, green peppercorns, a lot of smoke.",
+            "dietaryTags": [
+              "dairy_free",
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "91732995-9d26-4270-8b49-ddc5d6ca4884",
+            "name": "Khao soi",
+            "image": "photos/khao-soi.png",
+            "price": 1775,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.131Z",
+            "categoryId": "31597886-1720-4191-ad2a-637e9e71b949",
+            "description": "Chiang Mai curry noodles with a chicken leg, pickled mustard greens and a crisp nest on top.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:56.994Z",
+        "description": "One wok, one portion at a time, on the highest flame we have."
+      },
+      {
+        "id": "6ddb3e64-c151-4fe1-9721-12be5ca7eaab",
+        "name": "Over rice",
+        "items": [
+          {
+            "id": "d0e079b6-b7c6-4505-8a0d-8f69ff778911",
+            "name": "Pad kra pao",
+            "image": "photos/kra-pao.png",
+            "price": 1575,
+            "visible": true,
+            "groupIds": [
+              "1ecc22ab-d1b5-4927-ac37-cc58bc75dea9",
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "c363f329-67fb-4881-8ac9-406f5799a4bd",
+              "af5c8d56-9414-44ab-87e9-b6efebed7058"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.140Z",
+            "categoryId": "6ddb3e64-c151-4fe1-9721-12be5ca7eaab",
+            "description": "Holy basil, garlic and bird’s eye chilies over rice, with a crispy fried egg.",
+            "dietaryTags": [
+              "dairy_free",
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4c3c44bf-5700-4554-b557-a6a27ca39982",
+            "name": "Cashew chicken",
+            "image": "photos/cashew-chicken.png",
+            "price": 1625,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "c363f329-67fb-4881-8ac9-406f5799a4bd",
+              "af5c8d56-9414-44ab-87e9-b6efebed7058"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "nuts",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.149Z",
+            "categoryId": "6ddb3e64-c151-4fe1-9721-12be5ca7eaab",
+            "description": "Roasted chili jam, onion, dried chilies and a fistful of cashews.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a9c94306-cc2a-4a2a-b923-9a59c56e6b3d",
+            "name": "Garlic pepper pork",
+            "image": "photos/garlic-pork.png",
+            "price": 1575,
+            "visible": true,
+            "groupIds": [
+              "c363f329-67fb-4881-8ac9-406f5799a4bd",
+              "af5c8d56-9414-44ab-87e9-b6efebed7058"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.157Z",
+            "categoryId": "6ddb3e64-c151-4fe1-9721-12be5ca7eaab",
+            "description": "Seared pork under fried garlic and cracked pepper. Cucumber on the side.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a6b53085-b31c-446e-8218-d54b4564c7db",
+            "name": "Basil eggplant",
+            "image": "photos/basil-eggplant.png",
+            "price": 1475,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "c363f329-67fb-4881-8ac9-406f5799a4bd"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.163Z",
+            "categoryId": "6ddb3e64-c151-4fe1-9721-12be5ca7eaab",
+            "description": "Long eggplant and fried tofu in yellow bean sauce with Thai basil. No fish sauce.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:56.998Z",
+        "description": "Lunch-counter plates. Jasmine rice underneath, a fried egg if you are wise."
+      },
+      {
+        "id": "b1d8d1a4-bc88-4172-8a88-097eabaa497d",
+        "name": "Curries",
+        "items": [
+          {
+            "id": "66553938-0ac9-409e-a979-e3734b7ab407",
+            "name": "Green curry",
+            "image": "photos/green-curry.png",
+            "price": 1725,
+            "visible": true,
+            "groupIds": [
+              "56eb787e-993f-407f-a36c-1972794e5419",
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "c363f329-67fb-4881-8ac9-406f5799a4bd"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.170Z",
+            "categoryId": "b1d8d1a4-bc88-4172-8a88-097eabaa497d",
+            "description": "The hottest of the three. Thai eggplant, pea eggplant and basil.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free",
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0946d7b5-7cdf-45d0-a3de-7bd0ea896ad8",
+            "name": "Panang curry",
+            "image": "photos/panang.png",
+            "price": 1750,
+            "visible": true,
+            "groupIds": [
+              "56eb787e-993f-407f-a36c-1972794e5419",
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "c363f329-67fb-4881-8ac9-406f5799a4bd"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.177Z",
+            "categoryId": "b1d8d1a4-bc88-4172-8a88-097eabaa497d",
+            "description": "Thick and nutty, cooked down until it clings. Shredded makrut lime leaf on top.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "52eb524a-9a21-466b-b4a9-5468652d8cea",
+            "name": "Massaman short rib",
+            "image": "photos/massaman.png",
+            "price": 2250,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+              "c363f329-67fb-4881-8ac9-406f5799a4bd"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "peanuts",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.183Z",
+            "categoryId": "b1d8d1a4-bc88-4172-8a88-097eabaa497d",
+            "description": "Braised four hours with potato, onion, peanuts and cinnamon.",
+            "dietaryTags": [
+              "gluten_free",
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:57.006Z",
+        "description": "Pastes are pounded here. Each comes with rice in its own box."
+      },
+      {
+        "id": "23402f28-7bff-4a43-afd9-bb609962b969",
+        "name": "Rice & sides",
+        "items": [
+          {
+            "id": "783d7db9-b31b-40a1-8997-47b63c6db167",
+            "name": "Crab fried rice",
+            "image": "photos/crab-fried-rice.png",
+            "price": 2150,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.191Z",
+            "categoryId": "23402f28-7bff-4a43-afd9-bb609962b969",
+            "description": "Dungeness crab, egg and white pepper. Squeeze the lime.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "77a53eb6-0373-46d0-914f-43359347099e",
+            "name": "Jasmine rice",
+            "image": null,
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.196Z",
+            "categoryId": "23402f28-7bff-4a43-afd9-bb609962b969",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0964a073-644b-426e-9199-6d88ee3616f8",
+            "name": "Sticky rice",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.201Z",
+            "categoryId": "23402f28-7bff-4a43-afd9-bb609962b969",
+            "description": "Steamed in a basket. Eat it with your fingers.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f02d195e-d293-44bc-9dbf-150427d1e940",
+            "name": "Crispy fried egg",
+            "image": null,
+            "price": 275,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.207Z",
+            "categoryId": "23402f28-7bff-4a43-afd9-bb609962b969",
+            "description": "Lacy edges, soft yolk.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "35f3b52a-611c-49d9-ab13-1657e803a796",
+            "name": "Morning glory",
+            "image": null,
+            "price": 1050,
+            "visible": true,
+            "groupIds": [
+              "245e9e35-9708-4f11-afea-2b2d9c615c4f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.211Z",
+            "categoryId": "23402f28-7bff-4a43-afd9-bb609962b969",
+            "description": "Stir-fried with garlic, chilies and yellow bean.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "10944acd-1c08-4630-9b5c-ab00b880d74b",
+            "name": "Prik nam pla",
+            "image": null,
+            "price": 150,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.218Z",
+            "categoryId": "23402f28-7bff-4a43-afd9-bb609962b969",
+            "description": "Bird’s eye chilies in fish sauce and lime. Two ounces.",
+            "dietaryTags": [
+              "gluten_free",
+              "spicy"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:57.011Z",
+        "description": "To put out the fire, or to start one."
+      },
+      {
+        "id": "5d251307-0cb3-416d-b32a-108874f2e09c",
+        "name": "Sweets",
+        "items": [
+          {
+            "id": "750cf182-956b-46cf-b65d-910c78facfa0",
+            "name": "Mango sticky rice",
+            "image": "photos/mango-sticky-rice.png",
+            "price": 1100,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "sesame",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.225Z",
+            "categoryId": "5d251307-0cb3-416d-b32a-108874f2e09c",
+            "description": "Ripe mango, warm coconut rice, salted coconut cream and crisp mung beans.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "513971c6-9d1c-4f6f-aaf3-781f5854fd7e",
+            "name": "Coconut ice cream",
+            "image": "photos/coconut-ice-cream.png",
+            "price": 925,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "peanuts",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T05:22:57.299Z",
+            "categoryId": "5d251307-0cb3-416d-b32a-108874f2e09c",
+            "description": "Three scoops in the shell with peanuts, sweet corn and palm seeds.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "84ba2d5d-0a07-4fab-9fbc-8827f3dc085f",
+            "name": "Banana roti",
+            "image": "photos/banana-roti.png",
+            "price": 950,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.235Z",
+            "categoryId": "5d251307-0cb3-416d-b32a-108874f2e09c",
+            "description": "Fried in butter, cut in nine, condensed milk over everything.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:57.017Z",
+        "description": "Coconut, fruit and a pinch of salt."
+      },
+      {
+        "id": "7eb017f0-363b-41a5-9727-831e45465293",
+        "name": "Tea & coffee",
+        "items": [
+          {
+            "id": "b2b65cb2-c830-4210-ab53-83c99aec689b",
+            "name": "Thai iced tea",
+            "image": "photos/thai-iced-tea.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "6436cf17-4f15-44df-a1b7-d957dc369036",
+              "f5c047b6-1b86-4d92-bfaf-218dda6cd6ae"
+            ],
+            "variants": [
+              {
+                "id": "53b950e4-5994-4830-84c7-d0d6310c3d54",
+                "name": "16 oz",
+                "price": 525,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "19809656-fcd0-4c8d-9df3-682f9fb6a9a6",
+                "name": "24 oz",
+                "price": 675,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.241Z",
+            "categoryId": "7eb017f0-363b-41a5-9727-831e45465293",
+            "description": "Orange, creamy, and stronger than it looks.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4d09ba46-3870-49b8-8db1-0fb06c41217a",
+            "name": "Butterfly pea limeade",
+            "image": "photos/butterfly-pea-limeade.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "f5c047b6-1b86-4d92-bfaf-218dda6cd6ae"
+            ],
+            "variants": [
+              {
+                "id": "46dc10eb-c5bc-4b90-844b-4dceaa912455",
+                "name": "16 oz",
+                "price": 550,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "edb5ff31-a28c-4479-bffa-b3cb6c0ff122",
+                "name": "24 oz",
+                "price": 700,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.247Z",
+            "categoryId": "7eb017f0-363b-41a5-9727-831e45465293",
+            "description": "Blue until the lime goes in.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "688c20ff-4516-4481-a060-545121537f2b",
+            "name": "Oliang",
+            "image": "photos/oliang.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "f5c047b6-1b86-4d92-bfaf-218dda6cd6ae"
+            ],
+            "variants": [
+              {
+                "id": "d211f208-0668-4f38-9f89-355eb0a0ebf8",
+                "name": "16 oz",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "65e7374a-1803-48c3-b736-bb4da13bf3b3",
+                "name": "24 oz",
+                "price": 650,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "sesame",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.253Z",
+            "categoryId": "7eb017f0-363b-41a5-9727-831e45465293",
+            "description": "Black iced coffee brewed through a cloth filter with roasted corn and sesame.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "2e3baada-b20b-4a73-93da-98bf8b9d8420",
+            "name": "Hot jasmine tea",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.259Z",
+            "categoryId": "7eb017f0-363b-41a5-9727-831e45465293",
+            "description": "A pot for two.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4255c680-0048-4592-9f2e-796e6c42217f",
+            "name": "Sparkling water",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T05:22:57.264Z",
+            "categoryId": "7eb017f0-363b-41a5-9727-831e45465293",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 10,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T05:22:57.023Z",
+        "description": "Brewed strong, poured over crushed ice."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 14,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 4,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-22T08:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "af5c8d56-9414-44ab-87e9-b6efebed7058",
+        "max": 3,
+        "min": 0,
+        "name": "Add to it",
+        "usedBy": 6,
+        "options": [
+          {
+            "id": "8c6ae3b5-8bb5-45b6-bbfb-c69577d6d216",
+            "name": "Crispy fried egg",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          },
+          {
+            "id": "97457203-bf7f-44ec-a2a9-c93d46e1cef6",
+            "name": "Extra protein",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5e4adfe6-2ada-42cd-8ebc-6285954e7d59",
+            "name": "Extra vegetables",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a130fa71-f875-4798-98a2-263bffa2b928",
+            "name": "Prik nam pla on the side",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 50,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.958Z",
+        "description": "Up to three."
+      },
+      {
+        "id": "55ac1a40-e3a5-4f5e-8055-3dec9c9fe60d",
+        "max": 1,
+        "min": 1,
+        "name": "Dip",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "51b1de17-a64f-46bf-b56a-a290d38b0a82",
+            "name": "Jaew, roasted chili",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "30e1bdad-1f81-40ed-9400-dbcddfb5302d",
+            "name": "Sweet chili",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.968Z",
+        "description": ""
+      },
+      {
+        "id": "6436cf17-4f15-44df-a1b7-d957dc369036",
+        "max": 1,
+        "min": 1,
+        "name": "Milk",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "287f512c-6467-47f2-b1a5-5fe7cfccf345",
+            "name": "Evaporated milk",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "130b77ca-3dbd-4c9b-99a2-e70e1b015ced",
+            "name": "Coconut milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0868028d-e18c-4003-a1fc-f806c27892cc",
+            "name": "Oat milk",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 75,
+            "availableAgainAt": null
+          },
+          {
+            "id": "64a4d251-a2e3-40ad-ac0f-832d81b8ad4b",
+            "name": "No milk, with lime",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.979Z",
+        "description": ""
+      },
+      {
+        "id": "f4247e41-d33d-4f21-ac6f-f34a86cfe001",
+        "max": 1,
+        "min": 1,
+        "name": "Pounded with",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "cc94dc75-bf1f-4d4f-84d3-dbb4842ddf46",
+            "name": "Dried shrimp and peanuts",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "32363cd9-32b2-4976-93b7-95b7d11042cd",
+            "name": "Peanuts, no shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "badde1a6-0080-48e8-9866-b1b4897be755",
+            "name": "Dried shrimp, no peanuts",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.962Z",
+        "description": ""
+      },
+      {
+        "id": "1ecc22ab-d1b5-4927-ac37-cc58bc75dea9",
+        "max": 1,
+        "min": 1,
+        "name": "Protein",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "e865895e-7c96-4d79-899d-f664c8b263f5",
+            "name": "Minced chicken",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e7cd2813-322a-4d69-aa13-522d77c0b82d",
+            "name": "Minced pork",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0efef59d-7ccd-4716-aad3-8e4dcfbddb45",
+            "name": "Fried tofu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a9856650-3d03-42fa-932a-1152d314fb71",
+            "name": "Crispy pork belly",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ac8e3568-9d85-4b66-871e-9398a76e73be",
+            "name": "Shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.932Z",
+        "description": ""
+      },
+      {
+        "id": "56eb787e-993f-407f-a36c-1972794e5419",
+        "max": 1,
+        "min": 1,
+        "name": "Protein",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "fb6f9a23-c688-4c13-99c0-d14ceda1ee7b",
+            "name": "Chicken thigh",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "344d93ec-fa8b-4380-9d68-bcaf1dd72a29",
+            "name": "Beef",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2ebf4c56-1d0b-4156-a890-e2c2251901a7",
+            "name": "Fried tofu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "086b7e84-26ba-411f-8d72-4f177a640063",
+            "name": "Shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.940Z",
+        "description": ""
+      },
+      {
+        "id": "97f25f04-652e-4784-855c-2020ebe5968b",
+        "max": 1,
+        "min": 1,
+        "name": "Protein",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "3af16150-5c33-40fc-9e34-b7d4cf84bf1c",
+            "name": "Shrimp",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c9bcdc03-265f-4a8f-ac2f-d0d57bf0745c",
+            "name": "Chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3cf602ad-704e-4a11-ab7b-47950add2442",
+            "name": "Fried tofu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "54f843cf-9ddb-405e-a6c3-8a5c75edff0f",
+            "name": "Pork",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.927Z",
+        "description": ""
+      },
+      {
+        "id": "a03441ab-b57d-4cce-8d3b-d6f748143ac4",
+        "max": 1,
+        "min": 1,
+        "name": "Protein",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "91aa0bff-0075-41d8-a63d-bb0bc08fa1d5",
+            "name": "Pork",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "b1efbfd5-d716-4f44-b1c2-cba3b4da8cf4",
+            "name": "Chicken",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7b764569-6df7-440e-b3ff-577c30065bd1",
+            "name": "Fried tofu",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "36d1fee7-26f2-448a-aa83-e4cda98bc5dd",
+            "name": "Beef",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "70940125-aed5-4325-9781-eacac951d3af",
+            "name": "Shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.921Z",
+        "description": ""
+      },
+      {
+        "id": "c363f329-67fb-4881-8ac9-406f5799a4bd",
+        "max": 1,
+        "min": 1,
+        "name": "Rice",
+        "usedBy": 7,
+        "options": [
+          {
+            "id": "c821eb67-e29b-4aff-ba2e-4f837b96b92c",
+            "name": "Jasmine rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "96f3e5b8-3d45-4e79-b6ec-c37f76c73e34",
+            "name": "Sticky rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "04d6dd42-98b0-4660-bc93-7b6e405e2ebe",
+            "name": "Brown jasmine rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "71d70689-82e8-4537-91ff-d53abd8cd934",
+            "name": "No rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.946Z",
+        "description": ""
+      },
+      {
+        "id": "245e9e35-9708-4f11-afea-2b2d9c615c4f",
+        "max": 1,
+        "min": 1,
+        "name": "Spice level",
+        "usedBy": 13,
+        "options": [
+          {
+            "id": "717fd277-ea60-4516-b3a4-c81af2383ec7",
+            "name": "No heat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "00986811-b835-432d-afdf-3efea2ccf086",
+            "name": "Mild",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f03f8a42-299c-43a9-9e8b-96ad453b6950",
+            "name": "Medium",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0346f9ab-f8eb-4274-b652-531e282069c5",
+            "name": "Hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "474a0fa7-9db7-4525-97a7-c754e479e468",
+            "name": "Thai hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.907Z",
+        "description": "We cook to this level. Thai hot is a lot of chilies."
+      },
+      {
+        "id": "f5c047b6-1b86-4d92-bfaf-218dda6cd6ae",
+        "max": 1,
+        "min": 1,
+        "name": "Sweetness",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "6a9ca8c4-64d5-4ab9-a8f4-bfb5b26418f6",
+            "name": "Full",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "518867d1-69d6-47b2-a1fb-efd4e47c5a35",
+            "name": "Half",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d55fc91a-28f2-4de5-9db6-7de978b89861",
+            "name": "A little",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.973Z",
+        "description": ""
+      },
+      {
+        "id": "6a43088f-c2a9-46d9-b8f7-b4895f96a937",
+        "max": 1,
+        "min": 0,
+        "name": "With it",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "810b8c62-b57a-4dc5-b9a1-d95a36e2cbb8",
+            "name": "Sticky rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 350,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7a4e3ebb-9c55-4f67-9bbf-51db67da48f7",
+            "name": "Jasmine rice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.952Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Little Makrut",
+    "phone": "+15035550138",
+    "email": "hello@little-makrut.example",
+    "addressLine1": "2914 SE Alder Row",
+    "addressLine2": null,
+    "locality": "Portland",
+    "region": "OR",
+    "postcode": "97214",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/Los_Angeles",
+    "taxMode": "none",
+    "taxRatePpm": 0,
+    "taxLabel": "",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 20,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 45,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 2
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:30",
+          "weekday": 2
+        },
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 3
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:30",
+          "weekday": 3
+        },
+        {
+          "opens": "11:30",
+          "closes": "14:30",
+          "weekday": 4
+        },
+        {
+          "opens": "17:00",
+          "closes": "21:30",
+          "weekday": 4
+        },
+        {
+          "opens": "11:30",
+          "closes": "22:30",
+          "weekday": 5
+        },
+        {
+          "opens": "11:30",
+          "closes": "22:30",
+          "weekday": 6
+        },
+        {
+          "opens": "11:30",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "d9d57615-95df-4ed8-b1d8-2f8549591f1e",
+        "fee": 299,
+        "name": "Buckman & Sunnyside",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": 5000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T05:22:56.855Z"
+      },
+      {
+        "id": "1a8b5416-02a8-47b6-8d9d-4f958d12c954",
+        "fee": 399,
+        "name": "Hawthorne & Richmond",
+        "active": true,
+        "minimum": 2000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "97215"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.864Z"
+      },
+      {
+        "id": "b5a445ef-888b-4652-bd52-8eaf046a4cd9",
+        "fee": 549,
+        "name": "Alberta & Irvington",
+        "active": true,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "97211"
+          },
+          {
+            "match": "exact",
+            "postcode": "97212"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.875Z"
+      },
+      {
+        "id": "9e839854-f6b3-4f5b-a300-2427748dcc37",
+        "fee": 599,
+        "name": "Sellwood",
+        "active": false,
+        "minimum": 3500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "97202"
+          }
+        ],
+        "updatedAt": "2026-12-22T05:22:56.888Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

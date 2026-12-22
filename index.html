@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US" data-world="sour" data-ground="sour">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Little Makrut — Thai food on SE Alder Row, Portland</title>
+    <meta name="description" content="Thai food in southeast Portland, ordered by flavor: sour, salty, hot, sweet. Pickup and delivery.">
+    <meta name="theme-color" content="#c6e03a">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Little Makrut">
+    <meta property="og:title" content="Little Makrut — sour, salty, hot, sweet">
+    <meta property="og:description" content="Thai food in southeast Portland, ordered by flavor. Pickup and delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A green papaya salad standing in the word Sour on a lime-green background">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The first flavor's dish is the largest picture: fetch it first. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/som-tam.960w.avif" imagesrcset="/photos/som-tam.320w.avif 320w, /photos/som-tam.480w.avif 480w, /photos/som-tam.720w.avif 720w, /photos/som-tam.960w.avif 960w, /photos/som-tam.1200w.avif 1200w, /photos/som-tam.1600w.avif 1600w" imagesizes="(max-aspect-ratio: 1/1) 100vw, 58vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Little Makrut",
+        "servesCuisine": ["Thai"],
+        "telephone": "+1-503-555-0138",
+        "email": "hello@little-makrut.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "2914 SE Alder Row",
+          "addressLocality": "Portland",
+          "addressRegion": "OR",
+          "postalCode": "97214",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

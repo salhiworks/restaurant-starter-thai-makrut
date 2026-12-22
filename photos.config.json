@@ -1,0 +1,494 @@
+{
+  "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/thai-makrut (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+  "photos": [
+    {
+      "name": "som-tam",
+      "master": "generated/som-tam",
+      "ratio": "1:1",
+      "width": 1600,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200,
+        1600
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "Som tam: shredded green papaya with tomatoes, long beans, peanuts and two red chilies, piled high in a clay mortar with its wooden pestle"
+    },
+    {
+      "name": "kra-pao",
+      "master": "generated/kra-pao",
+      "ratio": "1:1",
+      "width": 1600,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200,
+        1600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Pad kra pao: holy basil chicken with red chilies beside jasmine rice, a crisp-edged fried egg on top, on a yellow plate"
+    },
+    {
+      "name": "pad-see-ew",
+      "master": "generated/pad-see-ew",
+      "ratio": "1:1",
+      "width": 1600,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200,
+        1600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Pad see ew: chopsticks lifting wide, dark, charred rice noodles from a turquoise plate with Chinese broccoli, egg and pork"
+    },
+    {
+      "name": "mango-sticky-rice",
+      "master": "generated/mango-sticky-rice",
+      "ratio": "1:1",
+      "width": 1600,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200,
+        1600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Mango sticky rice: fanned ripe mango against a dome of sticky rice with coconut cream and crisp mung beans, on a mint plate"
+    },
+    {
+      "name": "larb-gai",
+      "master": "generated/larb-gai",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Larb gai: minced chicken with mint, shallots and toasted rice powder, with cabbage, long beans and cucumber, on a pink plate"
+    },
+    {
+      "name": "tod-mun-pla",
+      "master": "generated/tod-mun-pla",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Tod mun pla: six fried red curry fish cakes on a pale blue plate with a cup of cucumber relish"
+    },
+    {
+      "name": "moo-ping",
+      "master": "generated/moo-ping",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Moo ping: five charred pork skewers on a banana leaf with a cup of dark chili dip"
+    },
+    {
+      "name": "spring-rolls",
+      "master": "generated/spring-rolls",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Crisp vegetable spring rolls, two cut open, on a coral plate with sweet plum sauce"
+    },
+    {
+      "name": "pad-thai",
+      "master": "generated/pad-thai",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Pad Thai with two seared prawns, tofu, bean sprouts, crushed peanuts, chili flakes and lime on a pink plate"
+    },
+    {
+      "name": "pad-kee-mao",
+      "master": "generated/pad-kee-mao",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Drunken noodles: wide rice noodles with chicken, holy basil, green peppercorns and chilies on a lilac plate"
+    },
+    {
+      "name": "khao-soi",
+      "master": "generated/khao-soi",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Khao soi: egg noodles and a chicken drumstick in golden coconut curry under a nest of crisp noodles"
+    },
+    {
+      "name": "cashew-chicken",
+      "master": "generated/cashew-chicken",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Cashew chicken with dried chilies and onion beside jasmine rice on a blue plate"
+    },
+    {
+      "name": "garlic-pork",
+      "master": "generated/garlic-pork",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Garlic pepper pork under fried garlic, with cucumber and jasmine rice on a pink plate"
+    },
+    {
+      "name": "basil-eggplant",
+      "master": "generated/basil-eggplant",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Eggplant and fried tofu with basil and red chilies beside jasmine rice on a mint plate"
+    },
+    {
+      "name": "green-curry",
+      "master": "generated/green-curry",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Green curry with chicken, Thai eggplant and basil in a yellow bowl"
+    },
+    {
+      "name": "panang",
+      "master": "generated/panang",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Panang curry with beef, coconut cream and shredded makrut lime leaf in a mint bowl"
+    },
+    {
+      "name": "massaman",
+      "master": "generated/massaman",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Massaman curry with short rib, potatoes, onions, peanuts and a cinnamon stick in a blue bowl"
+    },
+    {
+      "name": "crab-fried-rice",
+      "master": "generated/crab-fried-rice",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Crab fried rice with cucumber, lime and spring onion on a turquoise plate"
+    },
+    {
+      "name": "coconut-ice-cream",
+      "master": "generated/coconut-ice-cream",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Three scoops of coconut ice cream in half a coconut with peanuts, corn and palm seeds"
+    },
+    {
+      "name": "banana-roti",
+      "master": "generated/banana-roti",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Banana roti cut in nine squares with condensed milk on a yellow plate"
+    },
+    {
+      "name": "thai-iced-tea",
+      "master": "generated/thai-iced-tea",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "Thai iced tea: orange tea with milk sinking through crushed ice in a tall glass"
+    },
+    {
+      "name": "oliang",
+      "master": "generated/oliang",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "Oliang: black Thai iced coffee over crushed ice in a tall glass"
+    },
+    {
+      "name": "butterfly-pea-limeade",
+      "master": "generated/butterfly-pea-limeade",
+      "ratio": "1:1",
+      "width": 1200,
+      "widths": [
+        320,
+        480,
+        720,
+        960,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "anchor": "bottom",
+      "alt": "Butterfly pea limeade, indigo turning violet, with a lime wheel in a tall glass"
+    },
+    {
+      "name": "jar-sour",
+      "master": "generated/jar-sour",
+      "ratio": "3:4",
+      "width": 480,
+      "widths": [
+        120,
+        240,
+        480
+      ],
+      "alpha": true,
+      "avif": true,
+      "anchor": "bottom",
+      "alt": "Glass jar of sliced chilies in vinegar"
+    },
+    {
+      "name": "jar-salty",
+      "master": "generated/jar-salty",
+      "ratio": "3:4",
+      "width": 480,
+      "widths": [
+        120,
+        240,
+        480
+      ],
+      "alpha": true,
+      "avif": true,
+      "anchor": "bottom",
+      "alt": "Glass jar of fish sauce with chilies"
+    },
+    {
+      "name": "jar-hot",
+      "master": "generated/jar-hot",
+      "ratio": "3:4",
+      "width": 480,
+      "widths": [
+        120,
+        240,
+        480
+      ],
+      "alpha": true,
+      "avif": true,
+      "anchor": "bottom",
+      "alt": "Glass jar of roasted chili flakes"
+    },
+    {
+      "name": "jar-sweet",
+      "master": "generated/jar-sweet",
+      "ratio": "3:4",
+      "width": 480,
+      "widths": [
+        120,
+        240,
+        480
+      ],
+      "alpha": true,
+      "avif": true,
+      "anchor": "bottom",
+      "alt": "Glass jar of sugar"
+    },
+    {
+      "name": "jars",
+      "master": "generated/jars",
+      "ratio": "11:4",
+      "width": 1600,
+      "widths": [
+        480,
+        960,
+        1600
+      ],
+      "alpha": true,
+      "avif": true,
+      "anchor": "bottom",
+      "alt": "The four jars of a Thai table caddy in a row: chilies in vinegar, fish sauce, chili flakes and sugar"
+    },
+    {
+      "name": "makrut-lime",
+      "master": "generated/makrut-lime",
+      "ratio": "1:1",
+      "width": 960,
+      "widths": [
+        240,
+        480,
+        960
+      ],
+      "alpha": true,
+      "avif": true,
+      "anchor": "bottom",
+      "alt": "A knobbly green makrut lime with one double leaf"
+    },
+    {
+      "name": "room",
+      "master": "generated/room",
+      "ratio": "3:2",
+      "width": 2000,
+      "widths": [
+        480,
+        960,
+        1440,
+        2000
+      ],
+      "avif": true,
+      "alt": "The room before opening: a lime wall, a red tiled counter, pink tables with four-jar caddies and an open kitchen"
+    },
+    {
+      "name": "share",
+      "master": "generated/share",
+      "ratio": "40:21",
+      "width": 1200,
+      "position": "centre",
+      "widths": [],
+      "alt": "A green papaya salad standing in the word Sour on a lime-green background"
+    }
+  ]
+}
